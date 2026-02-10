@@ -1,0 +1,39 @@
+.box{
+    height: 600px;
+    width: 800px;
+}
+
+.header{
+    height:10%;
+    width: 100%;
+    background-color: blue;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.mix{
+    height: 80%;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+}
+
+.sidebar{
+    height: 100%;
+    width: 30%;
+    background-color: orangered;
+}
+
+.main-content{
+    height: 100%;
+    width: 70%;
+    background-color: orange;
+}
+
+.footer{
+    height: 10%;
+    width: 100%;
+    background-color: green;
+    margin-top: 10px;
+    color: white;
+}

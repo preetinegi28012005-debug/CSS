@@ -1,0 +1,68 @@
+/* pseuso class */
+/* .btn:hover{
+    background-color: red;
+    border-radius: 10px;
+} */
+
+/* pseudo element */
+/* .btn:active{
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+} */
+
+
+
+/* means target the all check box after this input */
+/* input:checked<label{
+    background-color: red;
+} */
+
+/* 1st letter of paragraph become red */
+/* p::first-letter{
+    color: red;
+} */
+
+/* 1st line of paragraph become blue */
+/* p::first-line{
+    color: rgb(17, 0, 255);
+} */
+
+/* become test yellow which we select */
+/* p::selection{
+    background-color: yellow;
+} */
+
+
+
+/* add properties to all input which have required */
+/* input[required]{
+    border-radius: 10px;
+} */
+
+/* add proprties to all email */
+/* input[type="email"]{
+    border-color: blueviolet;
+} */
+
+
+
+/* BOX MODEL */
+/* .container{
+    height: 400px;
+    width: 400px;
+    border: 1px solid cornflowerblue;
+    border-radius: 8px;
+}
+.div{
+    height: 200px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid red;
+}
+.div h1{
+    padding: 20px;
+    padding: 20px 30px;
+    padding: 20px 30px 10px;
+    padding: 10px 20px 30px 10px;
+} */

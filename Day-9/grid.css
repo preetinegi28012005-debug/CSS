@@ -1,0 +1,29 @@
+.container{
+    height: 600px;
+    width: 600px;
+    background-color: greenyellow;
+    display: grid;
+    grid-template-rows: 25% 25% 25% 25%;
+    grid-template-columns: 20% 40% 40%;
+}
+
+div{
+    background-color: purple;
+    border: 2px solid;
+}
+.header {
+    grid-column: 1/4;
+}
+
+.sidebar{
+    grid-row: 2/4;
+}
+
+.c1{
+    grid-column: 2/4;
+    grid-row: 2/3;
+}
+
+.footer{
+    grid-column: 1/4;
+}

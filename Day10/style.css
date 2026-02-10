@@ -1,0 +1,54 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+
+.main {
+    background-color: yellow;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.eyes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 100px;
+    z-index: 999;
+    gap: 20px;
+
+}
+
+.eye {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+.bal {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+}
+
+.smile {
+    width: 100px;
+    height: 80px;
+    border-bottom: 5px solid black;
+    border-radius: 0 0 50px 50px;
+    
+}

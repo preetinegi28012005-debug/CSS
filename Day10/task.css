@@ -1,0 +1,26 @@
+.box{
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+    color: green;
+    height: 40px;
+    width: 100px;
+    border-radius: 5px;
+    background-color: yellow;
+
+    transition: background-color 2s linear 1s;
+    transition: all 4s ease-in 2s;
+}
+
+button:hover{
+    color: pink;
+    height: 50px;
+    width: 400px;
+    background-color: purple;
+}

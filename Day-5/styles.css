@@ -1,0 +1,73 @@
+/* Intro: - 
+css: cascading style sheet 
+developer: haykon wium lie
+1994 introduced, mainly used 1996 and 3rd version in 2012 
+css version 4 in on working from 2014*/
+
+/* inline: applying css in same line 
+internal: styling in html document in head 
+external: style in another file and link using link tag */
+
+/* @import url('home.css');
+@import url('about.css');
+@import url('contact.css'); */
+/* use to import multiple css */
+
+
+/* h2{
+    color: palevioletred;
+} */
+/* inline> internal/External
+(Internal and external priority depends on link. link closer to which thats priority is high) */
+
+
+/* #heading1{
+    color: yellow;
+}
+
+.h1{
+    color: red;
+} */
+
+
+/* #i{
+    color: red;
+}
+.c{
+    color: pink;
+}
+h1{
+    color: green;
+}
+.container .box1 p{
+    color: yellow;
+}
+*{
+    margin: 0;
+    padding: 0;
+} */
+/* Priority: id>class>tag> grouping selector>universal(*) */
+
+
+/* .h1, #h2, h1{
+color: red;
+} */
+/* max prioroty */
+
+
+/* IMPORTANCE CONCEPTS - 1 */
+/* .container p{
+    color: red;
+} */
+/* .container>p{
+    color: green;
+} */
+/* h1+p{
+    color: blue;
+} */
+    
+/* h1~p{
+    color: green;
+}  */
+
+

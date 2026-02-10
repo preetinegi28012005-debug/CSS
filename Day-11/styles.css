@@ -1,0 +1,92 @@
+/* .box{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    margin: 30px;
+    position: absolute;
+
+    animation-name: boxMoving;
+    animation-duration: 3s;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+
+@keyframes boxMoving{
+    0%{
+        top: 10px;
+        left: 20px;
+    }
+
+    25%{
+        top: 10px;
+        left: 1000px;
+    }
+
+    50%{
+        top: 500px;
+        left: 1000px;
+    }
+
+    75%{
+        left: 10px;
+        top: 500px;
+    }
+
+    100%{
+        left: 10px;
+        top: 20px;
+    }
+} */
+
+/* @keyframes boxMoving{
+    from{
+        top: 10px;
+        left: 20px;
+    }
+    to{
+        top: 10px;
+        left: 1000px;
+    }
+} */
+
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    background-color: black;
+    height: 50px;
+    width: 1000px;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+h1{
+    color: Blue;
+    position: relative;
+    animation-name: textMoving;
+    animation-duration: 5s;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+@keyframes textMoving{
+    From{
+        color: red;
+        left: 10px;
+    }
+
+    to{
+        color: green;
+        left: 1200px;
+    }
+}
+
